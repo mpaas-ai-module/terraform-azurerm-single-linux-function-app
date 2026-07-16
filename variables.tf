@@ -90,3 +90,16 @@ variable "virtual_network_subnet_id" {
   type = string
 
 }
+
+# --- Added from old repo (missing in new as of comparison) ---
+variable "current_stack" {
+     type = string
+     description = " The Application Stack for the Windows Web App. Possible values include dotnet, dotnetcore, node, python, php, and java."
+}
+
+# --- Added from old repo (missing in new as of comparison) ---
+variable "stack_version" {
+  type        = string
+  description = "Version of the selected stack."
+
+}
