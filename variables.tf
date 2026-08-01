@@ -6,11 +6,6 @@ variable "location" {
   description = "The Azure Region where the Resource Group should exist."
   type        = string
 }
-variable "https_only" {
-  type    = bool
-  default = true
-
-}
 
 # # STORAGE ACCOUNT
 
@@ -83,23 +78,10 @@ variable "vnet_route_all_enabled" {
 
 }
 variable "public_network_access_enabled" {
-  type    = bool
+  type = bool
   default = true
 }
 variable "virtual_network_subnet_id" {
   type = string
-
-}
-
-# --- Added from old repo (missing in new as of comparison) ---
-variable "current_stack" {
-     type = string
-     description = " The Application Stack for the Windows Web App. Possible values include dotnet, dotnetcore, node, python, php, and java."
-}
-
-# --- Added from old repo (missing in new as of comparison) ---
-variable "stack_version" {
-  type        = string
-  description = "Version of the selected stack."
-
+  
 }
